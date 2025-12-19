@@ -1,0 +1,377 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.nav-main{
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+   
+    justify-items: center;
+    align-items: center;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+   display: flex;
+   gap: 20px;
+
+}
+.logo img{
+    width: 120px;
+    height: 30px;
+    gap: 20px;
+    
+}
+
+.menu ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding-left: 100px;
+    color: white;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: #fffefe;
+    font-size: 17px;
+    font-weight: 500;
+    transition: 0.3s;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+}
+
+.menu ul li a:hover{
+    color: red;
+}
+
+.nav-main h6 a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.nav-main h6 a:hover{
+    color: red;
+}
+
+.search-area{
+    position: relative;
+    display: inline-block;
+}
+
+.search-icon{
+    font-size: 24px;
+    cursor: pointer;
+    padding: 8px;
+    transition: .3s;
+}
+
+.search-area:hover .search-icon{
+    color: rgb(255, 246, 246);
+}
+
+.search-box{
+    position: absolute;
+    top: 45px;
+    right: 10px;
+    background: #fff;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    width: 220px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-10px);
+    transition: .3s;
+}
+
+.search-area:hover .search-box{
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.search-box input{
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.right-icon{
+    font-size: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.right-icon:hover{
+    color: red;
+}
+.right-part{
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+}
+
+
+@media (max-width: 768px){
+    .nav-main{
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .menu ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+/* ----------------- banner  ------------------- */
+.banner-main{
+    width: 100%;
+    height: 100vh;
+    background-image: url('../img/banner.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    position: relative;
+    z-index: 1;
+}
+
+
+.banner-main::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.2);
+    z-index: -1;
+}
+
+.left-part,
+.right-part{
+   
+    color: #fff;
+    padding: 20px;
+}
+
+
+.nav-main{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    background: transparent; 
+}
+.banner-main h2{
+  font-size: 62px;
+  width: 700px;
+
+}
+.banner-main p{
+  padding-top: 30px;
+  font-size: 22px;
+  width: 600px;
+
+}
+
+
+
+.small-btn{
+margin-top: 40px;
+    width: 200px;        
+    height: 70px;          
+    background: red;
+    border: none;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+/* hover effect */
+.small-btn:hover{
+    background: #cc0000;
+}
+
+.arrow{
+    font-size: 12px;
+}
+
+/* -------- banner -------- */
+/* -------- servise -------- */
+.services{
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 120px;
+    background: #f5f5f5;
+    position: relative;
+}
+
+.left{
+    width: 30%;
+}
+
+.tag{
+    font-size: 14px;
+    font-weight: bold;
+    color: red;
+}
+
+.left h1{
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.sub{
+    margin: 15px 0 20px;
+    color: #555;
+}
+
+.start-link{
+    display: inline-block;
+    font-weight: 600;
+    color: #222;
+    transition: .3s;
+}
+
+.start-link:hover{
+    color: red;
+}
+
+.slider-btns{
+    display: flex;
+    gap: 10px;
+    margin-top: 35px;
+}
+
+.slider-btns button{
+    width: 45px;
+    height: 45px;
+    border: 1px solid #ddd;
+    background: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.slider-btns button:hover{
+    background: red;
+    color: white;
+}
+
+/* RIGHT SLIDER */
+.right{
+    width: 68%;
+    overflow: hidden;
+}
+
+.slider-track{
+    display: flex;
+    gap: 25px;
+    transition: transform .5s ease;
+}
+
+.card{
+    width: 300px;
+    background: #fff;
+    flex-shrink: 0;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.1);
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3{
+    font-size: 20px;
+    padding: 15px 20px 5px;
+}
+
+.card p{
+    color: #666;
+    padding: 0 20px 15px;
+}
+
+.view{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #222;
+    font-weight: 600;
+    padding: 0 20px;
+    transition: .3s;
+    padding-right: 90px;
+}
+
+.view:hover{
+    color: red;
+}
+
+/* -------- servise -------- */
+
+ body {
+    margin: 0;
+    background: #000;
+    color: #fff;
+    font-family: 'Arial Black', Arial, sans-serif;
+    overflow-x: hidden;
+  }
+  .marquee-wrapper {
+    width: 100vw;
+    overflow: hidden;
+    border-bottom: 2px solid #333;
+  }
+  .marquee {
+    display: flex;
+    white-space: nowrap;
+    font-size: 3rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    align-items: center;
+    gap: 40px;
+  }
+  .gear {
+    color: #cc2222;
+    font-weight: 900;
+    font-size: 3rem;
+  }
